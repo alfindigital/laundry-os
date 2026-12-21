@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="laundryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="bubbleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded App Icon Background -->
+  <rect width="512" height="512" rx="112" fill="url(#laundryGrad)" />
+  
+  <!-- Outer Washing Machine Body -->
+  <rect x="96" y="76" width="320" height="360" rx="36" fill="#ffffff" />
+  
+  <!-- Top Panel -->
+  <rect x="96" y="76" width="320" height="64" rx="36" fill="#f1f5f9" />
+  <rect x="96" y="110" width="320" height="30" fill="#f1f5f9" />
+  <circle cx="140" cy="108" r="14" fill="#047857" />
+  <circle cx="180" cy="108" r="8" fill="#cbd5e1" />
+  <circle cx="210" cy="108" r="8" fill="#cbd5e1" />
+  <rect x="330" y="98" width="56" height="20" rx="10" fill="#10b981" />
+  
+  <!-- Washing Drum Outer Ring -->
+  <circle cx="256" cy="272" r="116" fill="#e2e8f0" />
+  <circle cx="256" cy="272" r="98" fill="#0f172a" />
+  
+  <!-- Washing Drum Glass Water & Foam -->
+  <circle cx="256" cy="272" r="86" fill="#0284c7" />
+  <path d="M 176 272 Q 216 250, 256 272 T 336 272 A 86 86 0 0 1 176 272" fill="#38bdf8" />
+  
+  <!-- Sparkling Bubbles -->
+  <circle cx="230" cy="240" r="14" fill="url(#bubbleGrad)" opacity="0.9" />
+  <circle cx="280" cy="250" r="10" fill="url(#bubbleGrad)" opacity="0.8" />
+  <circle cx="250" cy="290" r="18" fill="url(#bubbleGrad)" opacity="0.85" />
+  <circle cx="205" cy="285" r="9" fill="url(#bubbleGrad)" opacity="0.75" />
+</svg>

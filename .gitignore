@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Databases (dibuat lewat migrasi + seed, jangan di-commit)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
