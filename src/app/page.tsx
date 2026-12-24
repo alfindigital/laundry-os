@@ -103,7 +103,7 @@ export default async function HomePage() {
               Semangat Pagi, Kasir! 🧺
             </h1>
             <p className="text-emerald-100/90 text-xs sm:text-sm max-w-md">
-              Sistem kasir siap mencatat kiloan, cetak struk thermal, & kirim nota otomatis via WhatsApp.
+              Catat berat cucian dan cetak struk. Untuk mengirim nota, buka WhatsApp lalu tekan Kirim.
             </p>
           </div>
 

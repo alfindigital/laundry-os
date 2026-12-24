@@ -15,7 +15,7 @@ Stack: Next.js (App Router), React 19, SQLite (better-sqlite3), Drizzle ORM, Zod
 
 ## Demo
 
-Belum ada demo online.
+Coba di komputer sendiri dengan data contoh. Gunakan folder baru dan ikuti langkah di bawah. Pilih **Buat Nota Kasir** untuk mencoba alur kasir. Jangan masukkan data pelanggan asli karena demo belum memiliki pembatasan akses per pengguna.
 
 ## Menjalankan di lokal
 
@@ -25,7 +25,7 @@ Syarat: Node.js 22 atau lebih baru dan [pnpm](https://pnpm.io) (npm juga bisa un
 pnpm install
 pnpm db:migrate                # buat tabel di laundry.db
 pnpm db:seed                   # isi data contoh (outlet, 3 staf, 4 layanan, 1 pelanggan; semuanya dummy)
-pnpm dev                       # buka http://localhost:3000
+pnpm dev --hostname 127.0.0.1  # buka http://127.0.0.1:3000
 ```
 
 File `laundry.db` tidak ikut repo; selalu dibuat dari migrasi dan seed. Data seed: outlet "Laundry Contoh", staf `owner`, `cashier`, `operator`.
